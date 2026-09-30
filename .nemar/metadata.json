@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual Occlusions with Treadmill Walking Speeds EEG",
-  "description": "This dataset comprises EEG and biomechanical recordings from fifteen healthy young adults who walked on a treadmill at four different speeds (0.4, 0.8, 1.2, and 1.6 m/s) and while standing stationary, viewing a static projected scene through liquid crystal lenses that generated intermittent visual occlusions. The study aimed to characterize neurophysiological responses to visual occlusion during walking at varying gait speeds using 120-channel EEG, EMG, ground reaction force, and IMU data. This resource supports research into visual-motor integration and cortical dynamics of gait.",
-  "methods_description": "Data were collected using 8 Brain Vision Amplifiers with 120 EEG scalp electrodes, 110 noise electrodes, and 8 EMG electrodes (sternocleidomastoid and trapezius). Loadsol insoles recorded ground reaction forces and an APDM Opal IMU was placed on the lower back. Participants wore liquid crystal goggles generating intermittent visual occlusions while walking on a treadmill at 0.0, 0.4, 0.8, 1.2, and 1.6 m/s for 3-minute trials, with occlusion events occurring every 8-10 seconds lasting 1.5 seconds. Walking speed order was randomized across participants.",
+  "description": "Mobile EEG dataset from 15 healthy young adults who stood still and walked on a treadmill at 0.4, 0.8, 1.2, and 1.6 m/s while viewing a static projected scene through liquid crystal lenses that alternated between transparent and opaque states. The study examines how electrocortical responses to intermittent visual occlusions, in particular alpha synchronization, change with gait speed. It includes 120-channel scalp EEG, noise electrodes, neck EMG, insole ground reaction forces, and lower-back IMU data.",
+  "methods_description": "Participants wore a 120-channel scalp EEG cap with 110 mechanically coupled noise electrodes and 8 neck EMG electrodes, recorded with 8 BrainVision amplifiers. They also wore Loadsol insoles and an APDM Opal IMU on the lower back, plus a safety harness and LCD goggles. Each 3-minute condition (0.0, 0.4, 0.8, 1.2, 1.6 m/s, in randomized order) included visual occlusions lasting 1.5 s every 8-10 s. A static scene was projected onto a screen in front of the treadmill.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,22 +17,29 @@
       "term": "EEG"
     },
     {
-      "term": "gait"
+      "term": "visual occlusion"
     },
     {
       "term": "treadmill walking"
     },
     {
-      "term": "visual occlusion"
-    },
-    {
-      "term": "electromyography"
-    },
-    {
-      "term": "human locomotion"
+      "term": "gait speed"
     },
     {
       "term": "alpha synchronization"
+    },
+    {
+      "term": "mobile brain imaging"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     }
   ],
   "related_identifiers": [
@@ -69,7 +76,7 @@
     "eeg"
   ],
   "sizes": [
-    "3.6 GB (76 files)"
+    "3.31 GB (76 files)"
   ],
   "formats": [
     ".edf",
